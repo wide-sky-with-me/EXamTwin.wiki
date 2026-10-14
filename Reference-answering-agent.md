@@ -56,4 +56,4 @@ System prompt 三层合成：平台不变量（`platform/prompt_templates/answer
 
 ---
 
-[源文档](https://github.com/wide-sky-with-me/EXamTwin/blob/2bba6d2a716a3dacd399dafffaef9e8eab8b3705/docs/subsystems/answering-agent.md)
+[源文档](https://github.com/wide-sky-with-me/EXamTwin/blob/369e78b78b85c365cb6116d413292d8f38b4b823/docs/subsystems/answering-agent.md)

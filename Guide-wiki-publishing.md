@@ -2,7 +2,7 @@
 
 # Wiki 发布
 
-`docs/` 是唯一事实来源；[build_wiki.py](https://github.com/wide-sky-with-me/EXamTwin/blob/2bba6d2a716a3dacd399dafffaef9e8eab8b3705/scripts/build_wiki.py) 离线生成 Wiki 首页、侧栏、页脚及参考页。
+`docs/` 是唯一事实来源；[build_wiki.py](https://github.com/wide-sky-with-me/EXamTwin/blob/369e78b78b85c365cb6116d413292d8f38b4b823/scripts/build_wiki.py) 离线生成 Wiki 首页、侧栏、页脚及参考页。
 文档链接指向 Wiki，代码和笔记链接指向指定源版本；围栏和行内代码保持原样。产物放 `var/`，不提交主仓库。
 
 ## 1. 校验源文档
@@ -56,4 +56,4 @@ git -C var/github-wiki ls-remote origin HEAD
 
 ---
 
-[源文档](https://github.com/wide-sky-with-me/EXamTwin/blob/2bba6d2a716a3dacd399dafffaef9e8eab8b3705/docs/cookbook/wiki-publishing.md)
+[源文档](https://github.com/wide-sky-with-me/EXamTwin/blob/369e78b78b85c365cb6116d413292d8f38b4b823/docs/cookbook/wiki-publishing.md)

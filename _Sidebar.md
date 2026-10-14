@@ -11,6 +11,7 @@
 - [新增科目](Guide-adding-a-subject)
 - [数据管线操作](Guide-data-pipeline)
 - [本地开发与运行](Guide-local-development)
+- [公开仓库治理](Guide-repository-governance)
 - [对象存储运维](Guide-storage-operations)
 - [测试与检查](Guide-testing)
 - [Wiki 发布](Guide-wiki-publishing)

@@ -32,4 +32,4 @@
 
 ---
 
-[源文档](https://github.com/wide-sky-with-me/EXamTwin/blob/2bba6d2a716a3dacd399dafffaef9e8eab8b3705/docs/postmortem/2026-10-03-legacy-volumes-deleted.md)
+[源文档](https://github.com/wide-sky-with-me/EXamTwin/blob/369e78b78b85c365cb6116d413292d8f38b4b823/docs/postmortem/2026-10-03-legacy-volumes-deleted.md)

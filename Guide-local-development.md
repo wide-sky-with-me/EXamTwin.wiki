@@ -55,4 +55,4 @@ API 默认 `API_BIND_HOST=127.0.0.1`，ASGI 边界拒绝非 loopback 客户端�
 
 ---
 
-[源文档](https://github.com/wide-sky-with-me/EXamTwin/blob/2bba6d2a716a3dacd399dafffaef9e8eab8b3705/docs/cookbook/local-development.md)
+[源文档](https://github.com/wide-sky-with-me/EXamTwin/blob/369e78b78b85c365cb6116d413292d8f38b4b823/docs/cookbook/local-development.md)

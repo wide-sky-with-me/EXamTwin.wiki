@@ -48,4 +48,4 @@ uv run examtwin provider-smoke --provider llm,embedding
 
 ---
 
-[源文档](https://github.com/wide-sky-with-me/EXamTwin/blob/2bba6d2a716a3dacd399dafffaef9e8eab8b3705/docs/subsystems/model-providers.md)
+[源文档](https://github.com/wide-sky-with-me/EXamTwin/blob/369e78b78b85c365cb6116d413292d8f38b4b823/docs/subsystems/model-providers.md)

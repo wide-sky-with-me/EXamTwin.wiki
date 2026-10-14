@@ -70,8 +70,8 @@ Host 与 Origin。关闭 `LOCAL_ACCESS_ONLY` 且绑定非 loopback 时健康检�
 ## 决策记录
 
 架构取舍与被否方案在 `.agents/notes/implemented/architecture/`；产品行为取舍在
-`.agents/notes/implemented/feature/`。修改相关代码前先按 [notes 规则](https://github.com/wide-sky-with-me/EXamTwin/blob/2bba6d2a716a3dacd399dafffaef9e8eab8b3705/.agents/notes/AGENTS.md) 检索。
+`.agents/notes/implemented/feature/`。修改相关代码前先按 [notes 规则](https://github.com/wide-sky-with-me/EXamTwin/blob/369e78b78b85c365cb6116d413292d8f38b4b823/.agents/notes/AGENTS.md) 检索。
 
 ---
 
-[源文档](https://github.com/wide-sky-with-me/EXamTwin/blob/2bba6d2a716a3dacd399dafffaef9e8eab8b3705/docs/architecture.md)
+[源文档](https://github.com/wide-sky-with-me/EXamTwin/blob/369e78b78b85c365cb6116d413292d8f38b4b823/docs/architecture.md)

@@ -16,8 +16,8 @@
 | 复核 | 跨科目待复核项按 `paper_job_id` 分组；题位排序，并标明外部答卷或 AI 作答 |
 
 `/papers` 是按当前或最近科目重定向的入口，不是独立试卷目录。科目、试卷、任务、复核项身份在 URL 中；
-任务详情允许直接打开并刷新恢复。路由注册以 [App](https://github.com/wide-sky-with-me/EXamTwin/blob/2bba6d2a716a3dacd399dafffaef9e8eab8b3705/frontend/src/App.tsx) 为准，试卷路径构造、模式与
-身份解析由 [paper-routes](https://github.com/wide-sky-with-me/EXamTwin/blob/2bba6d2a716a3dacd399dafffaef9e8eab8b3705/frontend/src/lib/paper-routes.ts) 统一定义，不手抄完整路由表。
+任务详情允许直接打开并刷新恢复。路由注册以 [App](https://github.com/wide-sky-with-me/EXamTwin/blob/369e78b78b85c365cb6116d413292d8f38b4b823/frontend/src/App.tsx) 为准，试卷路径构造、模式与
+身份解析由 [paper-routes](https://github.com/wide-sky-with-me/EXamTwin/blob/369e78b78b85c365cb6116d413292d8f38b4b823/frontend/src/lib/paper-routes.ts) 统一定义，不手抄完整路由表。
 
 ## 当前状态所有权
 
@@ -35,7 +35,7 @@
 
 `localStorage` 保存主题、复核人、侧栏和最近科目等偏好；Grading 的外部答案导入路径还保存科目级导入任务
 ID，终态或订阅不可用时清除。这是已知实现差异，不把它描述为偏好存储。新开发的状态约束见
-[frontend 规则](https://github.com/wide-sky-with-me/EXamTwin/blob/2bba6d2a716a3dacd399dafffaef9e8eab8b3705/frontend/AGENTS.md)；统一迁移需独立验证恢复、切换科目和晚响应场景。
+[frontend 规则](https://github.com/wide-sky-with-me/EXamTwin/blob/369e78b78b85c365cb6116d413292d8f38b4b823/frontend/AGENTS.md)；统一迁移需独立验证恢复、切换科目和晚响应场景。
 
 ## 组件与样式
 
@@ -44,7 +44,7 @@ Ant Design 6 承担主题、表单、表格、上传、弹窗、抽屉、分页�
 主题 token，支持浅色、深色与跟随系统；领域 CSS 负责空间关系，不覆盖 `.ant-*` 内部 DOM。
 
 响应式：≥1024px 固定侧栏与双栏；600–1023px 可折叠侧栏、详情单栏；<600px 底部导航、整页详情、领域
-卡片代替表格。复核分组、题序与标题派生由 [review-groups](https://github.com/wide-sky-with-me/EXamTwin/blob/2bba6d2a716a3dacd399dafffaef9e8eab8b3705/frontend/src/lib/review-groups.ts) 的纯规则承担。
+卡片代替表格。复核分组、题序与标题派生由 [review-groups](https://github.com/wide-sky-with-me/EXamTwin/blob/369e78b78b85c365cb6116d413292d8f38b4b823/frontend/src/lib/review-groups.ts) 的纯规则承担。
 
 ## 契约
 
@@ -53,4 +53,4 @@ Ant Design 6 承担主题、表单、表格、上传、弹窗、抽屉、分页�
 
 ---
 
-[源文档](https://github.com/wide-sky-with-me/EXamTwin/blob/2bba6d2a716a3dacd399dafffaef9e8eab8b3705/docs/subsystems/frontend-workbench.md)
+[源文档](https://github.com/wide-sky-with-me/EXamTwin/blob/369e78b78b85c365cb6116d413292d8f38b4b823/docs/subsystems/frontend-workbench.md)

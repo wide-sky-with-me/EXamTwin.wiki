@@ -68,4 +68,4 @@ API 启动、`init`、`inventory` 与普通测试都不调用模型。
 
 ---
 
-[源文档](https://github.com/wide-sky-with-me/EXamTwin/blob/2bba6d2a716a3dacd399dafffaef9e8eab8b3705/docs/cookbook/data-pipeline.md)
+[源文档](https://github.com/wide-sky-with-me/EXamTwin/blob/369e78b78b85c365cb6116d413292d8f38b4b823/docs/cookbook/data-pipeline.md)

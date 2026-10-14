@@ -19,7 +19,7 @@
 
 整卷处理移出 HTTP 请求：PostgreSQL 持久任务 + 独立 Worker、5 页一段的 MinerU 检查点、租约接管、
 WebSocket 进度与只重试失败步骤。见 [paper-jobs](Reference-paper-jobs) 与
-[持久任务决策](https://github.com/wide-sky-with-me/EXamTwin/blob/2bba6d2a716a3dacd399dafffaef9e8eab8b3705/.agents/notes/implemented/architecture/2026-07-29-persistent-paper-jobs-on-postgresql.md)。
+[持久任务决策](https://github.com/wide-sky-with-me/EXamTwin/blob/369e78b78b85c365cb6116d413292d8f38b4b823/.agents/notes/implemented/architecture/2026-07-29-persistent-paper-jobs-on-postgresql.md)。
 
 ## 教训
 
@@ -27,4 +27,4 @@ WebSocket 进度与只重试失败步骤。见 [paper-jobs](Reference-paper-jobs
 
 ---
 
-[源文档](https://github.com/wide-sky-with-me/EXamTwin/blob/2bba6d2a716a3dacd399dafffaef9e8eab8b3705/docs/postmortem/2026-07-29-whole-pdf-mineru-timeout.md)
+[源文档](https://github.com/wide-sky-with-me/EXamTwin/blob/369e78b78b85c365cb6116d413292d8f38b4b823/docs/postmortem/2026-07-29-whole-pdf-mineru-timeout.md)

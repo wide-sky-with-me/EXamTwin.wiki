@@ -52,4 +52,4 @@ Web 中的科目与包分离：包是创建科目时可复用的能力模板，�
 
 ---
 
-[源文档](https://github.com/wide-sky-with-me/EXamTwin/blob/2bba6d2a716a3dacd399dafffaef9e8eab8b3705/docs/subsystems/subject-packs.md)
+[源文档](https://github.com/wide-sky-with-me/EXamTwin/blob/369e78b78b85c365cb6116d413292d8f38b4b823/docs/subsystems/subject-packs.md)

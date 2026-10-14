@@ -29,10 +29,11 @@ ExamTwin 面向 OxfordAQA International AS/A-level 数学与经济，把考试�
 - [新增科目](Guide-adding-a-subject)：声明能力、验证课纲与检索门禁。
 - [测试与检查](Guide-testing)：隔离回归、契约、集成与视觉测试。
 - [Wiki 发布](Guide-wiki-publishing)：从同一份文档生成首页、侧栏及参考页。
+- [仓库治理](Guide-repository-governance)：代码许可、第三方与资料边界、密钥保护和主分支规则。
 
 ## 规则与设计依据
 
-[根规则](https://github.com/wide-sky-with-me/EXamTwin/blob/2bba6d2a716a3dacd399dafffaef9e8eab8b3705/AGENTS.md) 与各目录 `AGENTS.md` 约束开发；[决策笔记](https://github.com/wide-sky-with-me/EXamTwin/tree/2bba6d2a716a3dacd399dafffaef9e8eab8b3705/.agents/notes) 记录选择原因和代价。
+[根规则](https://github.com/wide-sky-with-me/EXamTwin/blob/369e78b78b85c365cb6116d413292d8f38b4b823/AGENTS.md) 与各目录 `AGENTS.md` 约束开发；[决策笔记](https://github.com/wide-sky-with-me/EXamTwin/tree/369e78b78b85c365cb6116d413292d8f38b4b823/.agents/notes) 记录选择原因和代价。
 当前事实写在本目录，历史验收与设计取舍不作为当前完成声明。
 
 ## 事故复盘
@@ -43,4 +44,4 @@ ExamTwin 面向 OxfordAQA International AS/A-level 数学与经济，把考试�
 
 ---
 
-[源文档](https://github.com/wide-sky-with-me/EXamTwin/blob/2bba6d2a716a3dacd399dafffaef9e8eab8b3705/docs/README.md)
+[源文档](https://github.com/wide-sky-with-me/EXamTwin/blob/369e78b78b85c365cb6116d413292d8f38b4b823/docs/README.md)
